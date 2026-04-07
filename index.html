@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VSC — Vis and Son Company | ผู้นำพลาสติกฟิล์มคุณภาพสูง</title>
+  <meta name="description" content="VSC ผู้นำด้านการผลิตและจำหน่ายพลาสติกฟิล์มโพลีเอทิลีน กำลังผลิต 2,000 ตัน/เดือน ISO9001:2015"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Sarabun:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="topbar__inner">
+      <div class="topbar__contacts">
+        <a href="mailto:info@vsc.co.th" class="topbar__link">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          info@vsc.co.th
+        </a>
+        <span class="topbar__sep">|</span>
+        <a href="tel:02-316-3384" class="topbar__link">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          02-316-3384 / 02-751-0582
+        </a>
+      </div>
+      <div class="topbar__lang">
+        <button class="lang-btn active">TH</button>
+        <span>|</span>
+        <button class="lang-btn">EN</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#hero" class="navbar__logo">
+        <span class="logo-main">VSC</span>
+        <span class="logo-sub">VIS AND SON</span>
+      </a>
+      <nav class="navbar__nav" id="navMenu">
+        <a href="#hero" class="nav-link">หน้าแรก</a>
+        <a href="#about" class="nav-link">เกี่ยวกับเรา</a>
+        <div class="nav-item-drop">
+          <a href="#products" class="nav-link nav-drop-trigger">ผลิตภัณฑ์
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg>
+          </a>
+          <div class="nav-dropdown">
+            <div class="nd-col">
+              <p class="nd-head">อุตสาหกรรม</p>
+              <a href="#products">ฟิล์มหดรัดสินค้า</a>
+              <a href="#products">ฟิล์มหดสำหรับคลุมพัลเลท</a>
+              <a href="#products">ฟิล์มอุตสาหกรรม</a>
+              <a href="#products">ฟิล์มงานก่อสร้าง</a>
+              <a href="#products">ฟิล์มปูตู้คอนเทนเนอร์</a>
+            </div>
+            <div class="nd-col">
+              <p class="nd-head">เกษตรกรรม</p>
+              <a href="#products">ฟิล์มคลุมโรงเรือน</a>
+              <a href="#products">ฟิล์มคลุมแปลงเพาะปลูก</a>
+              <a href="#products">ถุงเพาะชำคุณภาพสูง</a>
+              <a href="#products">ฟิล์มปศุสัตว์</a>
+              <a href="#products">อุปกรณ์ประกอบโรงเรือน</a>
+            </div>
+            <div class="nd-col">
+              <p class="nd-head">สัตว์น้ำ & HDPE</p>
+              <a href="#products">ฟิล์มปูบ่อเลี้ยงสัตว์น้ำ</a>
+              <a href="#products">ฟิล์มคลุมถังอนุบาลกุ้ง</a>
+              <a href="#products">HDPE Geomembrane</a>
+              <a href="#products">Geotextile แผ่นใยสังเคราะห์</a>
+            </div>
+          </div>
+        </div>
+        <a href="#sustainability" class="nav-link">ความยั่งยืน</a>
+        <a href="#quality" class="nav-link">นวัตกรรม</a>
+        <a href="#news" class="nav-link">ข่าวสาร</a>
+        <a href="#contact" class="nav-link">ติดต่อเรา</a>
+      </nav>
+      <div class="navbar__right">
+        <a href="https://vscfilm.com" target="_blank" rel="noopener" class="btn-shop">ซื้อสินค้า</a>
+        <button class="hamburger" id="hamburger" aria-label="menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-decor">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+      <div class="blob b3"></div>
+      <div class="grain"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <span class="dot-pulse"></span>
+        Your Agriculture &amp; Industry Solutions Partner
+      </div>
+      <h1 class="hero__h1">
+        <span class="h1-line line-stroke">VSC</span>
+        <span class="h1-line line-solid">Polyethylene</span>
+        <span class="h1-line line-accent">Film &amp; Sheet</span>
+      </h1>
+      <p class="hero__desc">
+        ผู้นำด้านการผลิตพลาสติกฟิล์มโพลีเอทิลีน กำลังผลิต <b>2,000 ตัน/เดือน</b><br/>
+        ด้วยเครื่องจักรสมัยใหม่จากยุโรป มากกว่า <b>45 ปี</b> แห่งความเชื่อถือ
+      </p>
+      <div class="hero__actions">
+        <a href="#products" class="btn-primary">ดูผลิตภัณฑ์ทั้งหมด</a>
+        <a href="#about" class="btn-outline">เกี่ยวกับเรา</a>
+      </div>
+    </div>
+    <div class="hero__stats-bar">
+      <div class="hstat">
+        <div class="hstat__n">45+</div>
+        <div class="hstat__l">ปีประสบการณ์</div>
+      </div>
+      <div class="hstat__div"></div>
+      <div class="hstat">
+        <div class="hstat__n">2,000</div>
+        <div class="hstat__l">ตันต่อเดือน</div>
+      </div>
+      <div class="hstat__div"></div>
+      <div class="hstat">
+        <div class="hstat__n">ISO</div>
+        <div class="hstat__l">9001 &amp; 14001</div>
+      </div>
+      <div class="hstat__div"></div>
+      <div class="hstat">
+        <div class="hstat__n">3</div>
+        <div class="hstat__l">กลุ่มอุตสาหกรรม</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about__layout">
+        <div class="about__vis">
+          <div class="vis-card">
+            <div class="vis-card__inner">
+              <div class="vis-icon-wrap">
+                <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+              </div>
+              <p class="vis-card-title">Polyethylene Film &amp; Sheet</p>
+            </div>
+          </div>
+          <div class="floating-tag ft1">Industrial</div>
+          <div class="floating-tag ft2">Agricultural</div>
+          <div class="floating-tag ft3">Aquaculture</div>
+          <div class="floating-tag ft4">HDPE Geo</div>
+          <div class="geo-ring r1"></div>
+          <div class="geo-ring r2"></div>
+        </div>
+        <div class="about__txt">
+          <div class="eyebrow">เกี่ยวกับเรา</div>
+          <h2 class="sec-title">ยินดีต้อนรับสู่ VSC</h2>
+          <p class="about-lead">วีเอสซี (VSC) คือผู้นำด้านการผลิตและจำหน่าย <strong>พลาสติกฟิล์มและชีทประเภทโพลีเอทิลีน (Polyethylene)</strong> โดยคัดสรรเม็ดพลาสติกคุณภาพสูง เกรด heavy-duty ผลิตด้วยเครื่องจักรสมัยใหม่จากยุโรป</p>
+          <p class="about-body">รองรับกำลังการผลิตกว่า <strong>2,000 ตันต่อเดือน</strong> ภายใต้มาตรฐานสากล ทำให้เราเป็นที่ยอมรับจากลูกค้าทั้งในประเทศไทยและต่างประเทศมายาวนานกว่า <strong>45 ปี</strong> ทั้งภาคอุตสาหกรรม, เกษตรกรรมสมัยใหม่ และการเพาะเลี้ยงสัตว์น้ำ</p>
+          <p class="about-body">เราไม่หยุดยั้งในการวิจัยและพัฒนาสินค้าใหม่ โดยนำนวัตกรรมสมัยใหม่มาใช้ร่วมกับ <strong>Research and Development Center</strong> เพื่อออกแบบผลิตภัณฑ์ที่แก้ไขปัญหาลูกค้าได้อย่างแท้จริง</p>
+          <div class="cert-row">
+            <div class="cert-chip">ISO 9001:2015</div>
+            <div class="cert-chip">ISO 14001:2015</div>
+            <div class="cert-chip">Green Lv.3</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vmv-row">
+        <div class="vmv-box">
+          <div class="vmv-emoji">🎯</div>
+          <h3>วิสัยทัศน์</h3>
+          <p>มุ่งสู่การเป็นผู้ผลิตฟิล์มและชีทพลาสติกชั้นนำของภูมิภาคเอเชีย</p>
+        </div>
+        <div class="vmv-box">
+          <div class="vmv-emoji">🚀</div>
+          <h3>พันธกิจ</h3>
+          <ul>
+            <li>นำเสนอผลิตภัณฑ์มาตรฐานสากล</li>
+            <li>พัฒนานวัตกรรมอย่างต่อเนื่อง</li>
+            <li>รับผิดชอบต่อสังคมและสิ่งแวดล้อม</li>
+          </ul>
+        </div>
+        <div class="vmv-box">
+          <div class="vmv-emoji">💎</div>
+          <h3>ค่านิยมองค์กร</h3>
+          <ul>
+            <li>ความถูกต้องและเป็นธรรม</li>
+            <li>มุ่งมั่นสู่ความเป็นเลิศ</li>
+            <li>ลูกค้าคือคนสำคัญ</li>
+            <li>สร้างสรรค์สิ่งใหม่</li>
+            <li>ความสามัคคีในองค์กร</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section products" id="products">
+    <div class="products__bg"></div>
+    <div class="container">
+      <div class="sec-header">
+        <div class="eyebrow">ผลิตภัณฑ์</div>
+        <h2 class="sec-title">สินค้าของเรา</h2>
+        <p class="sec-desc">ครอบคลุมทุกความต้องการด้วยมาตรฐานการผลิตระดับสากล</p>
+      </div>
+
+      <div class="prod-tabs">
+        <button class="ptab active" data-filter="all">ทั้งหมด</button>
+        <button class="ptab" data-filter="industry">อุตสาหกรรม</button>
+        <button class="ptab" data-filter="agri">เกษตรกรรม</button>
+        <button class="ptab" data-filter="aqua">สัตว์น้ำ</button>
+        <button class="ptab" data-filter="hdpe">HDPE</button>
+      </div>
+
+      <div class="prod-grid" id="prodGrid">
+
+        <div class="pcard" data-cat="industry">
+          <div class="pcard__top"><span class="pcat-dot industry"></span><span class="pcat-label">อุตสาหกรรม</span></div>
+          <div class="pcard__icon">📦</div>
+          <h3>ฟิล์มหดรัดสินค้า</h3>
+          <p>ฟิล์มโพลีเอทิลีนสำหรับหดรัดสินค้าในกระบวนการผลิตอุตสาหกรรม คุณภาพ Heavy-duty</p>
+        </div>
+
+        <div class="pcard" data-cat="industry">
+          <div class="pcard__top"><span class="pcat-dot industry"></span><span class="pcat-label">อุตสาหกรรม</span></div>
+          <div class="pcard__icon">🏗️</div>
+          <h3>ฟิล์มหดสำหรับคลุมพัลเลท</h3>
+          <p>ออกแบบพิเศษสำหรับการคลุมพัลเลทสินค้า ป้องกันความเสียหายระหว่างขนส่ง</p>
+        </div>
+
+        <div class="pcard" data-cat="industry">
+          <div class="pcard__top"><span class="pcat-dot industry"></span><span class="pcat-label">อุตสาหกรรม</span></div>
+          <div class="pcard__icon">🏭</div>
+          <h3>ฟิล์มอุตสาหกรรม</h3>
+          <p>ฟิล์มสำหรับงานอุตสาหกรรมหลากหลายประเภท เกรด Heavy-duty</p>
+        </div>
+
+        <div class="pcard" data-cat="industry">
+          <div class="pcard__top"><span class="pcat-dot industry"></span><span class="pcat-label">อุตสาหกรรม</span></div>
+          <div class="pcard__icon">🧱</div>
+          <h3>ฟิล์มงานก่อสร้าง</h3>
+          <p>ฟิล์มป้องกันความชื้น ฝุ่น และสารเคมีในงานก่อสร้างทุกประเภท</p>
+        </div>
+
+        <div class="pcard" data-cat="industry">
+          <div class="pcard__top"><span class="pcat-dot industry"></span><span class="pcat-label">อุตสาหกรรม</span></div>
+          <div class="pcard__icon">🚢</div>
+          <h3>ฟิล์มปูตู้คอนเทนเนอร์</h3>
+          <p>ฟิล์มสำหรับปูรองในตู้คอนเทนเนอร์ ป้องกันความเสียหายจากความชื้น</p>
+        </div>
+
+        <div class="pcard" data-cat="agri">
+          <div class="pcard__top"><span class="pcat-dot agri"></span><span class="pcat-label">เกษตรกรรม</span></div>
+          <div class="pcard__icon">🌿</div>
+          <h3>ฟิล์มคลุมโรงเรือน</h3>
+          <p>ฟิล์มสำหรับโรงเรือนเกษตร ควบคุมแสง อุณหภูมิ และป้องกันแมลง</p>
+        </div>
+
+        <div class="pcard" data-cat="agri">
+          <div class="pcard__top"><span class="pcat-dot agri"></span><span class="pcat-label">เกษตรกรรม</span></div>
+          <div class="pcard__icon">🌾</div>
+          <h3>ฟิล์มคลุมแปลงเพาะปลูก</h3>
+          <p>ควบคุมวัชพืช รักษาความชื้นดิน เพิ่มผลผลิตทางการเกษตร</p>
+        </div>
+
+        <div class="pcard" data-cat="agri">
+          <div class="pcard__top"><span class="pcat-dot agri"></span><span class="pcat-label">เกษตรกรรม</span></div>
+          <div class="pcard__icon">🌱</div>
+          <h3>ถุงเพาะชำคุณภาพสูง</h3>
+          <p>ถุงพลาสติกสำหรับเพาะชำต้นกล้า ระบายน้ำได้ดี ทนต่อ UV</p>
+        </div>
+
+        <div class="pcard" data-cat="agri">
+          <div class="pcard__top"><span class="pcat-dot agri"></span><span class="pcat-label">เกษตรกรรม</span></div>
+          <div class="pcard__icon">🐄</div>
+          <h3>ฟิล์มปศุสัตว์</h3>
+          <p>ฟิล์มป้องกันความชื้นและสิ่งปนเปื้อนในฟาร์มปศุสัตว์</p>
+        </div>
+
+        <div class="pcard" data-cat="agri">
+          <div class="pcard__top"><span class="pcat-dot agri"></span><span class="pcat-label">เกษตรกรรม</span></div>
+          <div class="pcard__icon">🏠</div>
+          <h3>อุปกรณ์ประกอบโรงเรือน</h3>
+          <p>อุปกรณ์ครบครันสำหรับการสร้างและติดตั้งโรงเรือนเกษตร</p>
+        </div>
+
+        <div class="pcard" data-cat="aqua">
+          <div class="pcard__top"><span class="pcat-dot aqua"></span><span class="pcat-label">สัตว์น้ำ</span></div>
+          <div class="pcard__icon">🐟</div>
+          <h3>ฟิล์มปูบ่อเลี้ยงสัตว์น้ำ</h3>
+          <p>ฟิล์ม HDPE สำหรับบุรองบ่อกุ้ง บ่อปลา กันซึมคุณภาพสูง</p>
+        </div>
+
+        <div class="pcard" data-cat="aqua">
+          <div class="pcard__top"><span class="pcat-dot aqua"></span><span class="pcat-label">สัตว์น้ำ</span></div>
+          <div class="pcard__icon">🦐</div>
+          <h3>ฟิล์มคลุมถังอนุบาลลูกกุ้ง</h3>
+          <p>ออกแบบพิเศษสำหรับถังอนุบาลลูกกุ้ง ควบคุมสภาพแวดล้อมได้อย่างแม่นยำ</p>
+        </div>
+
+        <div class="pcard" data-cat="hdpe">
+          <div class="pcard__top"><span class="pcat-dot hdpe"></span><span class="pcat-label">HDPE</span></div>
+          <div class="pcard__icon">🔷</div>
+          <h3>HDPE Geomembrane</h3>
+          <p>แผ่น HDPE มาตรฐาน GRI GM-13 สำหรับงานวิศวกรรมธรณีและสิ่งแวดล้อม</p>
+        </div>
+
+        <div class="pcard" data-cat="hdpe">
+          <div class="pcard__top"><span class="pcat-dot hdpe"></span><span class="pcat-label">HDPE</span></div>
+          <div class="pcard__icon">🧵</div>
+          <h3>Geotextile แผ่นใยสังเคราะห์</h3>
+          <p>วัสดุใยสังเคราะห์สำหรับงานวิศวกรรมธรณี กรองน้ำ ป้องกันการกัดเซาะ</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SUSTAINABILITY -->
+  <section class="section sust" id="sustainability">
+    <div class="sust__layer"></div>
+    <div class="container">
+      <div class="sec-header center-light">
+        <div class="eyebrow light">ความยั่งยืน</div>
+        <h2 class="sec-title light">นโยบายความยั่งยืน</h2>
+        <p class="sec-desc light">VSC มุ่งมั่นดำเนินธุรกิจโดยคำนึงถึงสิ่งแวดล้อมและสังคม</p>
+      </div>
+      <div class="sust-grid">
+        <div class="sust-box">
+          <div class="sust-num">01</div>
+          <h3>ปฏิบัติตามมาตรฐาน</h3>
+          <p>ดำเนินการตรวจวัดด้านสิ่งแวดล้อมให้สอดคล้องกับข้อกำหนดตามพันธะสัญญา</p>
+        </div>
+        <div class="sust-box">
+          <div class="sust-num">02</div>
+          <h3>CSR สังคมและชุมชน</h3>
+          <p>สนับสนุนกิจกรรม CSR และป้องกันมลพิษที่อาจส่งผลกระทบกับชุมชน</p>
+        </div>
+        <div class="sust-box">
+          <div class="sust-num">03</div>
+          <h3>ใช้ทรัพยากรคุ้มค่า</h3>
+          <p>นำเทคโนโลยีมาบริหารทรัพยากรและพลังงาน ลดมลภาวะตั้งแต่ต้นทาง</p>
+        </div>
+        <div class="sust-box">
+          <div class="sust-num">04</div>
+          <h3>อุตสาหกรรมสีเขียว</h3>
+          <p>ได้รับมาตรฐานอุตสาหกรรมสีเขียว ระดับ 3 จากกระทรวงอุตสาหกรรม</p>
+        </div>
+        <div class="sust-box">
+          <div class="sust-num">05</div>
+          <h3>ปลูกจิตสำนึกพนักงาน</h3>
+          <p>ส่งเสริมความตระหนักด้านสิ่งแวดล้อมในองค์กรอย่างต่อเนื่อง</p>
+        </div>
+        <div class="sust-box">
+          <div class="sust-num">06</div>
+          <h3>ความยั่งยืนในธุรกิจ</h3>
+          <p>ขยายฐานลูกค้าผ่านระบบจัดการสิ่งแวดล้อมเพื่อสร้างความยั่งยืน</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUALITY -->
+  <section class="section quality" id="quality">
+    <div class="container">
+      <div class="sec-header">
+        <div class="eyebrow">นวัตกรรม &amp; คุณภาพ</div>
+        <h2 class="sec-title">ระบบบริหารคุณภาพ</h2>
+      </div>
+      <div class="quality-layout">
+        <div class="qcert-list">
+          <div class="qcert-card">
+            <div class="qcert-badge blue">ISO</div>
+            <div class="qcert-info">
+              <h3>ISO 9001:2015</h3>
+              <p>Quality Management System</p>
+              <blockquote>"ผลิตสินค้าภายใต้ระบบบริหารจัดการคุณภาพ ISO9001 พร้อมทีมงานผู้เชี่ยวชาญ จนได้รับการยอมรับจากลูกค้ามายาวนานกว่า 30 ปี"</blockquote>
+            </div>
+          </div>
+          <div class="qcert-card">
+            <div class="qcert-badge green">ISO</div>
+            <div class="qcert-info">
+              <h3>ISO 14001:2015</h3>
+              <p>Environmental Management System</p>
+              <p class="cert-scope">VIS AND SON COMPANY LIMITED (สาขานิคมอุตสาหกรรมบางปูเหนือ)</p>
+              <p class="cert-scope">HDPE Geomembrane, Greenhouse film, Pond liner film, and Container liner</p>
+            </div>
+          </div>
+        </div>
+        <div class="qpolicy">
+          <h3>นโยบายคุณภาพ</h3>
+          <div class="qp-items">
+            <div class="qp-item"><span class="qp-n">01</span><p>นวัตกรรมนำผลิตภัณฑ์ด้วยเทคโนโลยีและองค์ความรู้อันทันสมัย</p></div>
+            <div class="qp-item"><span class="qp-n">02</span><p>สินค้ามีระดับมาตรฐานสากล</p></div>
+            <div class="qp-item"><span class="qp-n">03</span><p>บุคลากรมีประสิทธิภาพ</p></div>
+            <div class="qp-item"><span class="qp-n">04</span><p>ปรับปรุงพัฒนาอย่างต่อเนื่อง</p></div>
+            <div class="qp-item"><span class="qp-n">05</span><p>ใส่ใจสังคมและสิ่งแวดล้อมอย่างยั่งยืน</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section news" id="news">
+    <div class="container">
+      <div class="sec-header">
+        <div class="eyebrow">ข่าวสารและกิจกรรม</div>
+        <h2 class="sec-title">อัปเดตล่าสุด</h2>
+      </div>
+      <div class="news-grid">
+        <div class="ncard ncard--feature">
+          <div class="ncard__img-area">
+            <div class="ncard__img-ph">
+              <span>VSC</span>
+            </div>
+          </div>
+          <div class="ncard__body">
+            <span class="ntag">ครบรอบ 46 ปี</span>
+            <h3>VSC ฉลองครบรอบ 46 ปี</h3>
+            <p>ฉลองครบรอบ 46 ปีแห่งความสำเร็จในการเป็นผู้นำด้านพลาสติกฟิล์มโพลีเอทิลีนในภูมิภาค</p>
+            <a href="#" class="ncard__link">อ่านเพิ่มเติม →</a>
+          </div>
+        </div>
+        <div class="ncard">
+          <div class="ncard__body">
+            <span class="ntag green">สินค้าใหม่</span>
+            <h3>ฟิล์มเกษตร 5 Layer รุ่นใหม่</h3>
+            <p>เปิดตัวฟิล์มเกษตร 5 ชั้น ทนทานกว่าเดิม รองรับสภาพอากาศประเทศไทย</p>
+            <a href="#" class="ncard__link">อ่านเพิ่มเติม →</a>
+          </div>
+        </div>
+        <div class="ncard">
+          <div class="ncard__body">
+            <span class="ntag blue">ความยั่งยืน</span>
+            <h3>Green Industry ระดับ 3</h3>
+            <p>VSC ได้รับมาตรฐานอุตสาหกรรมสีเขียว ระดับ 3 จากกระทรวงอุตสาหกรรม</p>
+            <a href="#" class="ncard__link">อ่านเพิ่มเติม →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="eyebrow">ติดต่อเรา</div>
+          <h2 class="sec-title">พร้อมให้บริการ</h2>
+          <p class="contact-intro">ทีมผู้เชี่ยวชาญของเราพร้อมตอบทุกคำถามและให้คำแนะนำ</p>
+          <div class="cinfo-items">
+            <div class="cinfo-item">
+              <div class="cinfo-icon">📍</div>
+              <div>
+                <strong>ที่อยู่</strong>
+                <p>บริษัท วิสและบุตร จำกัด<br/>112/2-3 หมู่ 12 ถนนบางพลี-กิ่งแก้ว<br/>ตำบลบางพลีใหญ่ อำเภอบางพลี<br/>จังหวัดสมุทรปราการ 10540</p>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-icon">📞</div>
+              <div>
+                <strong>โทรศัพท์</strong>
+                <p><a href="tel:02-316-3384">02-316-3384</a></p>
+                <p><a href="tel:02-751-0582">02-751-0582</a></p>
+                <p>แฟกซ์: <a href="tel:02-751-1614">02-751-1614</a></p>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-icon">✉️</div>
+              <div>
+                <strong>อีเมล</strong>
+                <p><a href="mailto:info@vsc.co.th">info@vsc.co.th</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-area">
+          <div class="form-card">
+            <h3>ลงทะเบียนรับข่าวสาร</h3>
+            <p>รับข้อมูลสินค้าใหม่และโปรโมชันพิเศษก่อนใคร</p>
+            <div class="newsletter">
+              <input type="email" placeholder="กรอกอีเมลของคุณ" class="nl-input"/>
+              <button class="nl-btn" onclick="handleNewsletter(this)">สมัคร</button>
+            </div>
+            <p class="form-note">เราไม่แชร์ข้อมูลของคุณให้บุคคลที่สาม</p>
+            <div class="form-shop-cta">
+              <p>สนใจสั่งซื้อสินค้า?</p>
+              <a href="https://vscfilm.com" target="_blank" rel="noopener" class="btn-primary">ไปที่ร้านค้าออนไลน์ →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="flogo">
+            <span class="flogo-vsc">VSC</span>
+            <span class="flogo-sub">VIS AND SON</span>
+          </div>
+          <p>ผู้นำด้านการผลิตและจำหน่ายพลาสติกฟิล์มโพลีเอทิลีน<br/>คุณภาพสูงมากกว่า 45 ปี</p>
+          <div class="fcerts">
+            <span>ISO 9001</span><span>ISO 14001</span><span>Green Lv.3</span>
+          </div>
+        </div>
+        <div class="footer-links-area">
+          <div class="fcol">
+            <h4>ผลิตภัณฑ์</h4>
+            <a href="#products">อุตสาหกรรม</a>
+            <a href="#products">ฟิล์มเกษตรกรรม</a>
+            <a href="#products">ฟิล์มปูบ่อ</a>
+            <a href="#products">HDPE Geomembrane</a>
+          </div>
+          <div class="fcol">
+            <h4>บริษัท</h4>
+            <a href="#about">เกี่ยวกับเรา</a>
+            <a href="#sustainability">นโยบายความยั่งยืน</a>
+            <a href="#quality">นวัตกรรม</a>
+            <a href="#news">ข่าวสาร</a>
+          </div>
+          <div class="fcol">
+            <h4>ติดต่อ</h4>
+            <a href="tel:02-316-3384">02-316-3384</a>
+            <a href="tel:02-751-0582">02-751-0582</a>
+            <a href="mailto:info@vsc.co.th">info@vsc.co.th</a>
+            <a href="https://vscfilm.com" target="_blank" rel="noopener">ซื้อสินค้าออนไลน์</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>©2024 VSC Vis and Son Company Limited. All Rights Reserved.</p>
+        <p>บริษัท วิสและบุตร จำกัด | 112/2-3 หมู่ 12 ถ.บางพลี-กิ่งแก้ว ต.บางพลีใหญ่ อ.บางพลี จ.สมุทรปราการ 10540</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="backtop" id="backTop" aria-label="back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
